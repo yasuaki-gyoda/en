@@ -10,7 +10,7 @@ redirect_from:
 Yasuaki Gyoda's website has been moved<br />
 from https://yasuaki-gyoda.sakura.ne.jp/wp/ to here.<br />
 <br />
-Designed assistant professor (YLC)<br />
+Designated assistant professor (YLC)<br />
 Institute for Advanced Research / Graduate School of Mathematics<br />
 Nagoya University<br />
 
